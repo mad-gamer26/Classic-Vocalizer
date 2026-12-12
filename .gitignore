@@ -1,0 +1,31 @@
+# Locally supplied firmware, voice packs, and derived engine code
+/Vendor/
+/Engine/generated/
+
+# Build and packaging output
+/build/
+/out/
+/engine-data/
+/DerivedData/
+*.app/
+*.xcarchive/
+*.ipa
+*.nvda-addon
+*.ipsw
+*.dmg
+*.zip
+*.dll
+*.o
+*.wav
+
+# Local Xcode, Python, and signing files
+.DS_Store
+xcuserdata/
+__pycache__/
+.venv/
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile

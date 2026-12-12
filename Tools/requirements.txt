@@ -1,0 +1,5 @@
+# Recompiler. The generated C depends on how capstone decodes each instruction, so keep it pinned.
+capstone==5.0.9
+lief>=0.16
+# Reference emulator used by Tools/reference/difftest.py
+unicorn==2.1.4

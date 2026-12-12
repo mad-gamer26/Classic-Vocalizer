@@ -1,0 +1,6 @@
+# Classic Vocalizer additions to iOS 4's VoiceServices rewrite rules (user_rules.txt format).
+# Appended to every voice's own rules; lines starting with # are ignored.
+# Syntax: /regex/flags --> "replacement"   (\b word boundary, i = case-insensitive)
+
+# "iOS" is spelled out as letters ("I O S"), not read as a word.
+/\bios\b/i --> " I O S "
