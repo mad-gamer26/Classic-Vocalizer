@@ -6,6 +6,10 @@ Each of those releases shipped Nuance's *Vocalizer* engine as 32-bit ARM code in
 
 This is a source distribution under the [MIT license](LICENSE). Building the full app or add-on requires locally supplied firmware and voice resources. See [Building](#building) for the required versions.
 
+## Install with AltStore Classic
+
+On your iPhone, open **Sources** in AltStore Classic and add [Mad Gamer Apps](https://apps.mad-gamer.com/). Then find **Classic Vocalizer** in that source and tap **Install**.
+
 ## Voices
 
 **iPhone OS 3.1.3** (33 voices, 16 kHz), appearing as "*Name* (iPhone OS 3)". The same
