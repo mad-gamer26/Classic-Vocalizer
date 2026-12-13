@@ -238,6 +238,14 @@ open -n --stdout /dev/stdout -a "Classic Vocalizer.app" --args -selftest
 
 The audio the system receives is sample-identical to the engine's output, apart from about 30 ms of leading silence that the system trims. Warm latency is under 10 ms.
 
+## Releasing a new iOS build
+
+The [MG Apps feed](https://apps.mad-gamer.com/) is maintained separately from GitHub Releases. Publishing an IPA does not update the feed.
+
+1. Publish the GitHub release and upload the final iOS IPA.
+2. Update Classic Vocalizer’s entry in `/var/www/apps/index.json` on the source server. Set `downloadURL` to the published IPA asset’s direct download URL, `size` to its exact size in bytes, and `date` to the release’s publication timestamp in ISO 8601 format. Read `version`, `buildVersion`, and `minOSVersion` from `CFBundleShortVersionString`, `CFBundleVersion`, and `MinimumOSVersion` in the final IPA’s app `Info.plist`. If the app’s bundle identifier or permissions changed, update `bundleIdentifier` and `appPermissions` as well.
+3. Fetch the live feed and confirm that the version, build, file size, and download URL match the published asset. Refresh MG Apps in AltStore Classic and confirm the new build appears and installs.
+
 ## Known limitations
 
 - **Emoji and other characters outside the Basic Multilingual Plane** make the 2010 engine reject the entire utterance. They're replaced with spaces before synthesis.
