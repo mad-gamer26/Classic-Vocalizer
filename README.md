@@ -8,7 +8,7 @@ This is a source distribution under the [MIT license](LICENSE). Building the ful
 
 ## Install with AltStore Classic
 
-On your iPhone, open **Sources** in AltStore Classic and add [Mad Gamer Apps](https://apps.mad-gamer.com/). Then find **Classic Vocalizer** in that source and tap **Install**.
+On your iPhone, open **Sources** in AltStore Classic and add [MG Apps](https://apps.mad-gamer.com/). Then find **Classic Vocalizer** in that source and tap **Install**.
 
 ## Voices
 
